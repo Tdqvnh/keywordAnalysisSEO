@@ -1,0 +1,54 @@
+Shape: (10689, 2)
+Columns: ['Keywords', 'Volume']
+
+First 50 rows:
+Row 0: Keywords='bệnh dại', Volume=8100
+Row 1: Keywords='chó cắn', Volume=5400
+Row 2: Keywords='chó dại', Volume=2900
+Row 3: Keywords='bị chó cắn', Volume=2900
+Row 4: Keywords='bị chó cắn nên làm gì', Volume=2400
+Row 5: Keywords='tiêm phòng dại', Volume=1900
+Row 6: Keywords='mèo cắn có sao không', Volume=1900
+Row 7: Keywords='bị mèo cào có sao không', Volume=1900
+Row 8: Keywords='mèo cào có sao không', Volume=1900
+Row 9: Keywords='tại sao chó dại sau khi cắn người lại chết', Volume=1900
+Row 10: Keywords='dấu hiệu bệnh dại', Volume=1600
+Row 11: Keywords='chó cắn người', Volume=1600
+Row 12: Keywords='bị mèo cắn có sao không', Volume=1600
+Row 13: Keywords='tiêm phòng dại mấy mũi', Volume=1600
+Row 14: Keywords='bị chuột cắn có sao không', Volume=1600
+Row 15: Keywords='chuột cắn có sao không', Volume=1600
+Row 16: Keywords='dấu hiệu chó bị dại', Volume=1300
+Row 17: Keywords='mèo cào có bị dại không', Volume=1300
+Row 18: Keywords='tiêm phòng dại mấy mũi giá bao nhiêu', Volume=1300
+Row 19: Keywords='virus dại', Volume=1300
+Row 20: Keywords='chích ngừa chó cắn', Volume=1300
+Row 21: Keywords='chó cắn sau bao lâu thì an toàn', Volume=1300
+Row 22: Keywords='vết chó cắn', Volume=1300
+Row 23: Keywords='dấu hiệu mèo bị dại', Volume=1300
+Row 24: Keywords='chuột hamster cắn có sao không', Volume=1300
+Row 25: Keywords='làm gì khi bị chó cắn nhẹ', Volume=1300
+Row 26: Keywords='bị mèo cào nhẹ có sao không', Volume=1300
+Row 27: Keywords='người bị chó dại cắn bao lâu thì phát bệnh', Volume=1000
+Row 28: Keywords='chích ngừa chó cắn bao nhiêu tiền', Volume=1000
+Row 29: Keywords='khi bị chó cắn phải theo dõi bao lâu', Volume=1000
+Row 30: Keywords='mũi tiêm chó cắn bao nhiêu tiền', Volume=1000
+Row 31: Keywords='mèo cắn', Volume=1000
+Row 32: Keywords='mèo cào', Volume=1000
+Row 33: Keywords='bị chuột cắn chảy máu có sao không', Volume=1000
+Row 34: Keywords='sau khi bị chó cắn bao lâu thì chích ngừa', Volume=1000
+Row 35: Keywords='tiêm ngừa chó cắn bao nhiêu mũi', Volume=1000
+Row 36: Keywords='tiêm phòng dại 1 mũi có được không', Volume=880
+Row 37: Keywords='tiêm phòng dại bao nhiêu tiền', Volume=880
+Row 38: Keywords='triệu chứng bệnh dại', Volume=880
+Row 39: Keywords='dấu hiệu bị dại', Volume=880
+Row 40: Keywords='chó cắn nên làm gì', Volume=880
+Row 41: Keywords='chó con cắn có sao không', Volume=880
+Row 42: Keywords='bị mèo cắn nhẹ có sao không', Volume=880
+Row 43: Keywords='bị mèo cắn nhẹ có sao ko', Volume=880
+Row 44: Keywords='chó con cắn có sao ko', Volume=880
+Row 45: Keywords='chó dại cắn người sau bao lâu thì chết', Volume=880
+Row 46: Keywords='bị chó cắn xước nhẹ ở chân có sao không', Volume=880
+Row 47: Keywords='bị mèo cào xước nhẹ', Volume=880
+Row 48: Keywords='biểu hiện chó bị dại', Volume=720
+Row 49: Keywords='bệnh dại ủ bệnh bao lâu', Volume=720

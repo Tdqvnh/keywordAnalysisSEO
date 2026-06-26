@@ -1,0 +1,430 @@
+Total rows: 481
+Unique groups: 371
+Unique topics: 10
+Unique specializations: 27
+
+Top 50 Groups by count:
+Group
+Điều trị               17
+Chăm sóc phục hồi      11
+Nguyên nhân            10
+Dấu hiệu                9
+Tác dụng phụ            7
+Dinh dưỡng              7
+Mẹo dân gian            7
+Định nghĩa              7
+Sản phẩm hỗ trợ         6
+Thuốc điều trị          4
+Biến chứng              4
+Lời khuyên              4
+Chẩn đoán               3
+Vị trí đau              3
+Phòng ngừa              3
+Cách xử lý              3
+Phân loại bệnh          2
+Tư thế nằm              2
+Bài thuốc dân gian      2
+Cây thuốc dân gian      2
+Gây đau dạ dày          2
+Nguy cơ                 2
+Đau do kháng sinh       2
+Thực phẩm kiêng         2
+Tổng quan bệnh          2
+Mật ong trị             2
+Giảm đau cấp tốc        2
+Thuốc dạ dày            2
+Thuốc Yumangel          2
+Dược lý                 2
+Thông tin chung         2
+Phân biệt bệnh          2
+Đau thượng vị           2
+Xử lý khẩn cấp          2
+Thuốc hỗ trợ            2
+Thông tin thuốc         2
+Chế độ ăn               2
+Đau do thuốc            1
+Phân loại thuốc         1
+Thuốc dạng gel          1
+Thuốc cụ thể            1
+Dấu hiệu qua ảnh        1
+Efferalgan dạ dày       1
+Gel Yumangel            1
+Chẩn đoán hình ảnh      1
+Panadol trị đau         1
+Paracetamol trị đau     1
+Thuốc Omeprazol         1
+NaHCO3 trị đau          1
+Nội soi                 1
+
+Unique Group Names (all):
+Nguyên nhân
+Đau dạ dày cuối
+Đau dạ dày thai kỳ
+Dấu hiệu
+Biểu hiện thai kỳ
+Điều trị
+Cách điều trị
+Mẹo dân gian
+Thuốc điều trị
+Chăm sóc phục hồi
+Đau 3 tháng cuối
+Cách xử lý
+Chăm sóc
+Tác dụng phụ
+Lời khuyên
+Định nghĩa
+Chăm sóc thai kỳ
+Rối loạn tiêu hóa
+Vị trí đau
+Đau lan lưng
+Đau ban đêm
+Triệu chứng kèm
+Đau khi đói
+Buồn nôn ói
+U dạ dày
+Dấu hiệu chung
+Giai đoạn đầu
+Đau âm ỉ
+Đau kèm tiêu chảy
+Xót ruột
+Đau theo giờ
+Sôi bụng
+Đau kèm ho
+Mô tả đau
+Đau dữ dội
+Đi ngoài máu
+Dấu hiệu nặng
+Đắng miệng
+Ợ hơi
+Chảy máu
+Biểu hiện buồn nôn
+Thời gian đau
+Cơn đau quặn
+Đau dạ ruột
+Kèm đầy hơi
+Kèm hôi miệng
+Đau dạ tràng
+Kèm đi ngoài
+Kèm chóng mặt
+Đau khi ăn
+Kèm ho
+Biểu hiện chung
+Kèm tiêu chảy
+Âm ỉ buồn nôn
+Khó thở buồn nôn
+Ói liên tục
+Triệu chứng chung
+Gây mất ngủ
+Đau thượng vị
+Buồn nôn mệt
+Kèm sốt
+Tiêu chảy kèm
+Ợ hơi ợ chua
+Buồn nôn kèm
+Đau buổi chiều
+Đau quặn thắt
+Mức độ đau
+Sốt kèm theo
+Khó thở kèm
+Hội chứng ruột
+Nôn ói kèm
+Vị trí quanh rốn
+Đau dạ tá tràng
+Uống gì giảm
+Xì hơi kèm
+Đau râm ran
+Hôi miệng kèm
+Đau sau ăn
+Bụng căng cứng
+Đau ê ẩm
+Biểu hiện đau
+Đau quặn
+Đau nặng
+Đầy bụng nôn
+Xì hơi nhiều
+Hình ảnh đau
+Nôn ói
+Bụng sôi
+Đau hành tá tràng
+Mức độ nặng
+Đau tiêu chảy
+Khái niệm bệnh
+Đau từng cơn
+Ợ hơi nhiều
+Dấu hiệu nhẹ
+Xì hơi
+Đau buổi tối
+Đau do bia
+Nguyên nhân khác
+Đau đại tràng
+Đau do nhịn
+Đau khi no
+Ho do dạ dày
+Đau do stress
+Đau do trào ngược
+Đau do ăn no
+Đau do HP
+Đau do kháng sinh
+Đau do canxi
+Đau về chiều
+Thói quen xấu
+Nguyên nhân chung
+Bệnh kèm theo
+Thực phẩm kiêng
+Sau ăn đau
+Nguyên nhân stress
+Triệu chứng tiêu hóa
+Triệu chứng buồn nôn
+Biện pháp tại nhà
+Giảm đau cấp
+Hỏi đáp điều trị
+Tổng quan bệnh
+Ăn uống trào ngược
+Đau nặng cấp
+Uống gì
+Nguyên nhân bệnh
+Mẹo giảm đau
+Triệu chứng đi kèm
+Tư thế nằm
+Ăn uống tiêu chảy
+Giảm đau cấp tốc
+Mãn tính chữa
+Nên uống gì
+Xử lý tại nhà
+Phẫu thuật mổ
+Thảo dược uống
+Tổng quát xử lý
+Truyền nước
+Xử trí cấp tính
+Đơn thuốc
+Kháng sinh ảnh hưởng
+Giảm đau tại nhà
+Uống gì tốt
+Thuốc buồn nôn
+Phác đồ điều trị
+Cách chữa trị
+Xử lý buồn nôn
+Thuốc thượng vị
+Phác đồ cấp tính
+Chẩn đoán
+Quy trình khám
+Kiểu đau
+Thông tin chung
+Thuật ngữ Anh
+Phân biệt bệnh
+Giai đoạn bệnh
+Khái niệm chung
+Đau dạ dày ruột
+Đau mãn tính
+Nguyên nhân trào ngược
+Nguyên nhân HP
+Đau dạ dày tá tràng
+Cảm giác đau
+Định nghĩa bệnh
+Tiên lượng bệnh
+Thời gian khỏi
+Biến chứng
+Cần phẫu thuật
+Gây tiêu chảy
+Vã mồ hôi
+Gây ho
+Ra máu
+Hơi thở hôi
+Gây chóng mặt
+Bị khó thở
+Phải nhập viện
+Cấp cứu
+Xử lý cấp tính
+Nơi khám uy tín
+Địa điểm khám
+Tìm cơ sở y tế
+Dinh dưỡng
+Ăn trào ngược
+Uống mật ong
+Nhịn ăn gián đoạn
+Uống sữa
+Dầu ô liu
+Bữa sáng
+Ăn yến mạch
+Ăn bánh bao
+Kiêng đồ chua
+Thức uống tốt
+Ăn khi tiêu chảy
+Phòng ngừa
+Ăn uống sai
+Thói quen ăn uống
+Chế độ ăn
+Đồ uống hại
+Bia rượu
+Mẹo chữa bệnh
+Giảm đau ban đêm
+Sơ cứu ban đầu
+Xử lý cấp tốc
+Điều trị khẩn cấp
+Biểu hiện nặng
+Sơ cứu
+Phân loại
+Tổng quan
+Mối liên hệ
+Căng thẳng dạ dày
+Đối tượng bệnh
+Dược lý
+Xử lý khẩn cấp
+Triệu chứng
+Phân loại bệnh
+Dịch vụ y tế
+Chăm sóc cấp bách
+Cách giảm đau
+Xoa bóp bụng
+Phác đồ y tế
+Khám bệnh
+Mức độ bệnh
+Giải phẫu
+Thông tin bệnh
+Thuốc hỗ trợ
+Dấu hiệu HP
+Lây nhiễm HP
+Etoricoxib gây đau
+Tiêu chảy do thuốc
+Xử lý tác dụng phụ
+Thuốc giảm đau
+Efferalgan trị đau
+Thuốc trị đau
+Thuốc Ebysta
+Viên nhai Mỹ
+Thuốc Sulpiride
+Gel trị đau
+Thuốc chữ Y
+Thuốc Inore Kit
+NaHCO3 trị đau
+Thuốc Omeprazol
+Paracetamol trị đau
+Panadol trị đau
+Thuốc Yumangel
+Gel Yumangel
+Efferalgan dạ dày
+Sản phẩm hỗ trợ
+Thuốc cụ thể
+Thuốc dạng gel
+Thuốc gây đau
+Kháng sinh gây đau
+Thuốc dạ dày
+Phương pháp xét nghiệm
+Sản phẩm sữa
+Nước uống tốt
+Thực phẩm tốt
+Trái cây tốt
+Nước uống kiêng
+Rau củ tốt
+Nước ép tốt
+Mật ong trị
+Hoa quả tốt
+Đồ uống tốt
+Thực phẩm chức năng
+Hoa quả kiêng
+Đồ uống kiêng
+Sữa tốt
+Bữa ăn tốt
+Đồ uống hỗ trợ
+Món ăn tốt
+Đồ uống sáng
+Trái cây kiêng
+Đồ uống
+Nước dừa
+Nước mía
+Dầu ôliu
+Trà ô long
+Bổ sung Canxi
+Ô mai
+Phở bò
+Bánh mì sữa
+Sữa hỗ trợ
+Thanh long
+Bột sắn dây
+Chuối tiêu chín
+Thực phẩm bổ sung
+Đồ uống giảm đau
+Ăn no quá
+Bỏ bữa sáng
+Thực phẩm khi đói
+Ăn nhanh
+Nguy cơ
+Thói quen ăn
+Trái cây phù hợp
+Gây đau dạ dày
+Lời khuyên ăn uống
+Món ăn hợp
+Sữa nghệ đặc trị
+Nước uống kiềm
+Canxi bổ trợ
+Thực phẩm nên ăn
+Cây thuốc dân gian
+Diện chẩn điều trị
+Rượu thuốc điều trị
+Bấm huyệt giảm đau
+Mật ong điều trị
+Y học cổ truyền
+Vị thuốc dân gian
+Nghệ mật ong
+Bấm huyệt trị
+Thảo dược trị
+Hỗ trợ giảm đau
+Bấm huyệt
+Bấm huyệt dạ dày
+Phương pháp điều trị
+Điều trị tự nhiên
+Bài thuốc dân gian
+Thảo dược
+Diện chẩn bấm huyệt
+Thông tin thuốc
+Thuốc đặc trị
+Thuốc Đông y
+Thuốc dạng gói
+Gói uống
+Bài tập Yoga
+Bài tập hỗ trợ
+Yoga giảm đau
+Phương pháp hỗ trợ
+Thuốc Efferalgan
+Men tiêu hóa
+Thuốc Esomeprazole
+Gói thuốc dạ dày
+Thuốc đau âm ỉ
+Thuốc Omeprazole
+Viên nhai Antacil
+Dạng viên
+Viên nhai
+Dạng gói
+Dùng Efferalgan
+Thuốc dạng sữa
+Thuốc dạng viên
+Thuốc nên dùng
+Thuốc bổ trợ
+Phân loại thuốc
+Đau do thuốc
+Điều trị khẩn
+Thuốc gói xanh
+Thuốc theo triệu chứng
+Lưu ý sử dụng
+Sau sinh mổ
+Đau sau sinh
+Nguyên nhân lo âu
+Liên hệ bệnh lý
+Lo âu dạ dày
+Phim ảnh
+Văn hóa phẩm
+Kết quả siêu âm
+Khả năng chẩn đoán
+Dấu hiệu qua ảnh
+Chẩn đoán hình ảnh
+Nội soi
+Phương pháp chẩn đoán
+Đau dạ dày trẻ
+Đối tượng cụ thể
+Giải phẫu học
+Định nghĩa tiếng Anh
+Thuật ngữ
+Thuật ngữ tiếng Anh
+Trị tại nhà
+Bệnh dạ dày
+Tìm kiếm cộng đồng

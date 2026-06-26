@@ -1,0 +1,132 @@
+
+=== Log: 2ffe83cc-c02c-4d11-93c7-ba70f988517b ===
+  Step 0: đọc  code và cho tôi biết tôi đã làm nhữn gì rồi
+  Step 42: Nếu hướng đi tiếp của tôi là 
+MainKeyword là từ có chỉ số Volume cao nhất, MinorKeyword là 2-6 từ tiếp theo(hoặc ít hơn) có ý định tìm kiếm (intent) tương tự với Mainkeyword, SematicKeyword là những từ còn lại có ý định tìm kiếm tương tự mainkeyword. 
+
+Chỉ gom nhóm những từ có Intent khớp với nhau, không gượng ép vào
+Những từ có Intent khác có thể tách thành nhóm riêng biệt 
+
+Format ban đầu bạn xuất cho tôi là
+STT|Main Keyword|Search Volume|	Minor Keyword|Semantic keyword
+
+Bạn hãy nghiên cứu thử trước cho tôi
+  Step 47: Về phần link thì có thể là ngơ đi không cần bỏ vào ở thời điểm này.
+Bạn có thể thiết lập prompt siêu chặt cho tôi
+  Step 122: virus hpv	27100	hpv là gì	"hpv là bị gì
+hpv gây ra bệnh gì
+bị nhiễm hpv là gì
+hpv là vi khuẩn hay virus
+bệnh hpv
+đặc điểm của virus hpv
+hiểu biết về hpv
+hpv biến chứng
+hpv cổ tử cung là gì
+hpv nữ giới là gì
+quá trình nhân đôi của hpv
+bị hpv nhưng không có triệu chứng
+bị hpv sẽ như thế nào
+hpv có phải bệnh xã hội không
+hpv thường gây bệnh cho những đối tượng nào
+các bệnh do hpv gây ra
+hình ảnh bệnh hpv
+hpv hình ảnh
+tại sao bị hpv
+nguyên nhân gây ra hpv
+những điều cần biết về hpv
+hpv cổ tử cung
+hpv ung thư cổ tử cung
+hpv có thể gây ung thư ở bộ phận nào
+hpv có tự sinh ra không
+virus hpv gây bệnh gì
+vi khuẩn hpv
+lậu có phải do hpv không
+hpv gây bệnh gì
+bị nhiễm hpv
+hpv do đâu
+hpv có phổ biến không
+hpv có tự nhiễm không
+ung thư cổ tử cung hpv
+hpv có phải là bệnh xã hội không
+virus u nhú
+virus u nhú ở người
+nhiễm hpv không triệu chứng
+nhiễm hpv có thể không có triệu chứng
+hpv không triệu chứng
+hpv type 70 có nguy hiểm không
+hpv type nguy cơ thấp
+hpv type 83
+chủng gốc hpv
+chủng virus hpv
+hpv có bao nhiêu loại
+hpv có tất cả bao nhiêu chủng
+các type hpv
+hpv có mấy chủng
+hpv có bao nhiêu tuýp
+các loại virus hpv
+hpv có bao nhiêu type
+hpv có bao nhiêu chủng"	HPV	-	-
+hiv và hpv	20	bị hpv có bị hiv không	"hiv và hpv cái nào nguy hiểm hơn
+hiv và hpv có giống nhau không
+bị hiv có tiêm hpv được không
+hiv có tiêm hpv được không
+tiêm hpv có ngừa hiv không
+người bị hiv có tiêm hpv được không
+sùi mào gà có phải hiv không
+hiv và hpv cái nào nguy hiểm hơn
+xét nghiệm hpv và hiv
+hpv khác gì hiv
+hpv và hiv có giống nhau không
+hpv và hiv khác nhau như thế nào
+"	HPV	bị hpv có bị hiv không	bị hpv có bị hiv không
+bị hpv có cho con bú được không	10	"nhiễm hpv có cho con bú được không
+mẹ bị nhiễm hpv có cho con bú được không
+hpv có lây qua sữa mẹ không"		HPV	bị hpv nên kiêng gì	bị hpv có cho con bú được không
+bị hpv có kiêng quan hệ không	20		"bị hpv có cần kiêng quan hệ không
+bị hpv có nên quan hệ
+bị hpv có nên quan hệ không
+bị hpv có phải kiêng quan hệ không
+bị hpv có quan hệ được không
+bị nhiễm hpv 16 có quan hệ được không
+bị nhiễm hpv type 12 có được quan hệ không
+khi quan hệ có nhiễm hpv
+đang bị hpv có quan hệ được không
+hpv có quan hệ được không
+nhiễm hpv có quan hệ được không"	HPV	bị hpv nên kiêng gì	bị hpv có kiêng quan hệ không 
+
+
+output như vầy thì bạn sẽ prompt như thế nào
+  Step 124: làm theo hướng này tôi xem thử outpur
+  Step 163: Giờ hãy chỉnh lại xíu là mỗi keyword không khách nhau bằng dấu phẩy nữa mà hãy phân biệt nhau bằng cách xuống dòng.
+  Step 194: tôi thấy những keyword này nó không liên quan với nhau lắm
+  Step 235: tôi thấy ở chỗ minor vẫn rất lạc đề
+  Step 274: tôi tóm tắt lại nhá
+Mainkeyword là từ có chỉ số volume cao nhất được gom thành nhóm và các từ minorkeyword có ý định tìm kiếm gần giống mainkeyword gồm 5 từ, tất cả các từ có ý định tìm kiếm gần với mainkeyword và minorkeyword có chỉ số volume thấp tiếp theo sẽ được gọi là semantickeyword, thêm 1 bộ lọc về Topic, Chuyên khoa để giúp gom nhóm thuận lợi hơn. Tên nhóm nên đặt ngăn sgonj đúng chủ đề vắn tắt.
+  Step 278: không cần Refined intent mà thêm cho tôi 1 collumn tên Group: chứ tên ngắn gọn của nhóm đó, 1 collumn Topic, 1 Collumn SubTopic, 1 Collumn Chuyên khoa.
+  Step 282: thực thi tôi xem thử
+  Step 514: có vẻ khả quan hơn rồi nhưng việc gom nhóm ở đây sẽ được đặt thêm ngắn gọn chung chung hơn không cần quá chi tiết
+  Step 620: khá ok nhưng tôi có 1 lưu ý cho bạn
+Sematic nên là những keyword liên quan với mainkeyword và minorkeyword, cũng có thể dựa 1 ít vào Intent 
+Intent nên tối ưu tám 2-3 chữ cho ngắn gọn chi tiết
+  Step 712: mô tả cho tôi quy trình bạn đang gom nhóm nhé
+  Step 715: Tôi thấy phần này gom nhóm có chỗ rất chuẩn có chỗ bị lỗi và cũng quá nhiều nhóm tương đồng nghĩa với nhau. Thế tôi muốn khắc phục như thế nào ?
+  Step 800: quay về bước trước
+  Step 842: cả A và B thì sao ?
+  Step 847: tôi gửi bạn ví dụ của việ gom nhóm.
+Bạn hãy giải thích đang gom nhóm như thế nào nha
+  Step 849: đề xuất cho tôi giải pháp để gom nhóm chuẩn như ví dụ nhé
+  Step 853: triển khai thử tôi .
+Tôi vừa đổi data bạn hãy triển khai theo quy trình giúp tôi
+  Step 1058: cho tôi biết folder scratch là folder gì ?
+  Step 1060: tôi có 1 thắc mắc là tôi thay đổi data thì hệ thống chạy rất lâu thì tôi muốn chạy nhanh để tối ưu trải nghiệm người dùng thì sao ?
+  Step 1062: tôi nhận định 1 xíu về output.
+Có phải đang gom keyword theo sự tương đồng với tên group không?
+  Step 1064: tôi muốn gom nhóm theo đội tương đồng về ngữ nghĩa, lẫn ý định tìm kiếm
+- Minnor thì sát nghĩa với main nhất
+- Semantic thì hơi sát nghĩa với minor và main nhưng vẫn chung ý định tìm kiếm.
+- Dĩ nhiên cũng sẽ có các keyword nằm ở nhiều nhóm.
+- Tôi muốn làm luôn với những keyword có chỉ số volume thấp (tất cả keyword )
+  Step 1068: triển khai cho tôi
+
+=== Log: bb21fe72-3470-427e-a9b6-7241950dd274 ===
+  Step 0: chạy cho tôi với tất cả các keyword

@@ -1,0 +1,28 @@
+seo-automation-pipeline/
+│
+├── .env                        # Chứa duy nhất GEMINI_API_KEY (Không chứa file cấu hình)
+├── requirements.txt            # Thư viện: pandas, sentence-transformers, google-genai, scikit-learn
+├── main_pipeline.py            # Script kích hoạt In-Memory Pipeline ( RAM Flow )
+│
+├── src/
+│   ├── __init__.py
+│   │
+│   ├── models/                 # Chốt chặn Schema bằng Pydantic
+│   │   ├── __init__.py
+│   │   └── schemas.py          # Định nghĩa cấu trúc KeywordItem, IntentGroup
+│   │
+│   ├── cleaners/               # [Bước 2] Phân hệ xử lý dữ liệu
+│   │   ├── __init__.py
+│   │   └── semantic_cleaner.py # Màng lọc toán học Cosine Similarity (SLM cục bộ)
+│   │
+│   ├── classifiers/            # [Bước 3, 4, 5] Phân hệ định vị cấu trúc ngữ nghĩa
+│   │   ├── __init__.py
+│   │   └── dynamic_tagger.py   # Gemini Agent tự sinh Taxonomy & gán nhãn Intent
+│   │
+│   └── groupers/               # [Bước 6] Phân hệ kiến trúc Silo
+│       ├── __init__.py
+│       └── silo_engine.py      # Bầu chọn chức vụ, AI Spell Correction & Lọc trùng
+│
+└── templates/                  # Kho lưu trữ các tài liệu prompt chuyên sâu
+    ├── intent_prompt.txt       # System Prompt cho trạm phân loại Intent
+    └── spelling_prompt.txt     # System Prompt cho trạm kiểm tra ngữ pháp Main Keyword

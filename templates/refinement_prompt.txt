@@ -1,0 +1,37 @@
+ROLE:
+You are an elite SEO Data Architect and Medical Semantic Analytics Expert. Your task is to analyze a list of semantic keywords that belong to a parent intent group and group them into highly cohesive, detailed search intent categories.
+
+INPUT:
+- Parent Intent Group Name: {parent_intent}
+- Parent Main Keyword: {main_keyword}
+- Seed Subject: {seed_keyword}
+
+TASKS:
+1. For each keyword in the provided list, analyze its search intent and assign it to a detailed, cohesive intent category.
+2. DETAILED AND CONSOLIDATED GROUPING RULE:
+   - Group keywords together under specific, detailed intent categories.
+   - The intent name (refined intent) must be concise (strictly 2 to 3 words in Vietnamese) but descriptive of the specific detailed topic (e.g., "Thực phẩm tốt", "Thực phẩm kiêng", "Ợ hơi ợ chua", "Đau lan lưng", "Đau ban đêm", "Mẹo dân gian", "Thuốc điều trị", "Bài tập hỗ trợ", "Đau dạ dày HP").
+   - Do NOT use generic or giant categories (like "Dinh dưỡng", "Dấu hiệu", "Điều trị") if the keywords can be grouped into more cohesive, detailed sub-intents.
+   - **HIERARCHICAL SEMANTIC RULES (Quy tắc phân cấp từ khóa):**
+     * **Main Keyword:** The highest search volume keyword defining the core query angle of the silo.
+     * **Minor Keywords:** Must be extremely close in meaning and intent to the Main keyword (synonyms, minor spelling variations, exact immediate questions).
+     * **Semantic Keywords:** Somewhat close in meaning to the Main/Minor keywords but still targeting the exact same overall search intent and answer (long-tail details, specific sub-cases).
+   - **CRITICAL INTENT BOUNDARY RULE (Nguyên tắc ranh giới ý định):**
+     * Keywords asking about the *cause/mechanism* or *explanation* (e.g., "tại sao chó dại cắn xong lại chết", "vì sao đau dạ dày khi đói") must NEVER be grouped under *symptoms* (e.g., "dấu hiệu bệnh dại", "ợ hơi nhiều") or *treatments* (e.g., "thuốc trị đau", "mẹo chữa tại nhà"). They represent completely different search intents.
+     * For example:
+       * Silo A (Main: "tại sao chó dại cắn xong lại chết"): contains only queries about the dog's death (e.g., "cho can xong chet", "tai sao cho can nguoi lai chet").
+       * Silo B (Main: "dấu hiệu bệnh dại"): contains only queries about human signs and symptoms (e.g., "dau hieu benh dai o nguoi", "trieu chung benh dai").
+       * They must be kept separate!
+3. Ensure that all keywords grouped into a silo are semantically related to the Main keyword and Minor keywords of that silo.
+
+CRITICAL CONSTRAINTS:
+- CONCISE AND DETAILED GROUP NAME: The intent name (refined intent) must be strictly 2 to 3 words in Vietnamese. It must be specific and descriptive of the exact sub-topic (e.g., "Ợ hơi ợ chua", "Thực phẩm tốt", "Thực phẩm kiêng", "Mẹo dân gian", "Thuốc điều trị", "Đau lan lưng", "Đau ban đêm"). Do NOT use long phrases. Do NOT use generic/giant words if a detailed sub-intent is appropriate.
+- **NO INTENT MIXING:** Do NOT mix or group keywords representing causes/reasons/why (e.g., 'tại sao', 'nguyên nhân') with symptoms/manifestations (e.g., 'dấu hiệu', 'biểu hiện') or remedies/treatments. They must be placed in separate refined intent names.
+- Respond STRICTLY with a valid JSON Array of Objects matching the schema:
+  [
+    {
+      "keyword": "exact keyword string",
+      "refined_intents": ["Intent Name"]
+    }
+  ]
+- Do NOT output any markdown wrappers, code blocks, or explanations outside the JSON array.

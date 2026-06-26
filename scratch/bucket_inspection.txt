@@ -1,0 +1,37 @@
+                     Topic         Chuyên khoa  count
+21              Đau dạ dày            Tiêu hóa    218
+9               Đau dạ dày          Dinh dưỡng     59
+12              Đau dạ dày             Dược lý     33
+10              Đau dạ dày            Dược học     31
+26              Đau dạ dày     Y học cổ truyền     22
+34     Đau dạ dày ở bà bầu            Sản khoa     17
+6               Đau dạ dày  Chẩn đoán hình ảnh      9
+17              Đau dạ dày            Nhi khoa      9
+32        Đau dạ dày do HP            Tiêu hóa      8
+24              Đau dạ dày     Vật lý trị liệu      7
+13              Đau dạ dày           Dược phẩm      7
+22              Đau dạ dày       Tâm thần kinh      6
+30              Đau dạ dày              Đông y      5
+19              Đau dạ dày            Sản khoa      5
+14              Đau dạ dày           Giải phẫu      5
+16              Đau dạ dày     Ngôn ngữ y khoa      4
+27              Đau dạ dày      Y học dân gian      3
+23              Đau dạ dày            Ung bướu      2
+25              Đau dạ dày          Xét nghiệm      2
+28              Đau dạ dày        Y học vật lý      2
+29              Đau dạ dày      Y tế công cộng      2
+33      Đau dạ dày do rượu            Tiêu hóa      2
+18              Đau dạ dày       Nội tổng quát      2
+35     Ảnh hưởng của chanh          Dinh dưỡng      2
+1        Thuốc Paracetamol            Dược học      2
+15              Đau dạ dày      Không xác định      2
+11              Đau dạ dày           Dược liệu      2
+7               Đau dạ dày             Cấp cứu      2
+5               Đau dạ dày            Chăm sóc      2
+4        Tình yêu khó khăn    Văn hóa giải trí      2
+2   Thông tin thuốc dạ dày           Dược phẩm      2
+20              Đau dạ dày           Thần kinh      1
+8               Đau dạ dày           Cộng đồng      1
+31        Đau dạ dày do HP          Dinh dưỡng      1
+3       Tác dụng phụ thuốc            Dược học      1
+0    Bệnh tiêu hóa kết hợp            Tiêu hóa      1
